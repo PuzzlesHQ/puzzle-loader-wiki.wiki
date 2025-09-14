@@ -44,7 +44,7 @@ JetBrains Toolbox simplifies installation and updates for all platforms.
       `yay -S jetbrains-toolbox`
 
 - **Ubuntu / Debian (.deb)**  
-      `sudo apt install ./jetbrains-toolbox-<version>.deb`
+      todo
 
 **Install IntelliJ IDEA**
 - Open JetBrains Toolbox, find **IntelliJ IDEA Community Edition**, and click **Install**.  
