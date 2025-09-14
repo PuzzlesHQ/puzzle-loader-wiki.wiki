@@ -3,7 +3,6 @@
 - **Home**
   - [Overview](Overview)
   - [Getting Started](Getting-Started)
-
 - **Development Setup**
   - [IntelliJ IDEA Install](IntelliJ-IDEA-Install)
   - [IntelliJ IDEA Setup](IntelliJ-IDEA-Setup)
