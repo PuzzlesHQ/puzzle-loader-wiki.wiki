@@ -1,6 +1,6 @@
 # Puzzle Loader Wiki
 
-- **Home**
+- **[Home](Home)**
   - [Overview](Overview)
   - [Getting Started](Getting-Started)
 - **Development Setup**
