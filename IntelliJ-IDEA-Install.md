@@ -1,6 +1,18 @@
 # IntelliJ IDEA Installation
 
-## Direct Installation (without Toolbox)
+There are **two ways to install IntelliJ IDEA**.  
+Choose the one that best fits your needs:
+
+- [**Direct Installation**](#Direct-Installation) – Download IntelliJ IDEA directly from JetBrains and install it yourself.  
+  *Good if you just need IntelliJ IDEA and prefer a one-time manual setup.*
+
+- [**JetBrains Toolbox**](#JetBrains-Toolbox) – Install the Toolbox app first, then install IntelliJ IDEA from within it.  
+  *Best if you plan to manage multiple JetBrains IDEs.*
+
+---
+
+
+## Direct Installation
 
 The download process is the same for **Windows**, **macOS**, and **Linux**:
 
@@ -28,7 +40,7 @@ The download process is the same for **Windows**, **macOS**, and **Linux**:
 
 ---
 
-## Using JetBrains Toolbox
+## JetBrains Toolbox
 JetBrains Toolbox simplifies installation and updates for all platforms.
 
 **Download (All Platforms)**
