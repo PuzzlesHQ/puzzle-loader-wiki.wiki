@@ -1,4 +1,4 @@
-# IntelliJ IDEA Setup for Puzzle Modding
+# IntelliJ IDEA Setup
 
 For Puzzle modding, there’s very little configuration required—  
 the only essential step is installing the **Minecraft Development** plugin.
