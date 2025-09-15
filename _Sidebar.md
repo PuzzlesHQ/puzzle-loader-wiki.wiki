@@ -7,3 +7,5 @@
   - [IntelliJ IDEA Install](IntelliJ-IDEA-Install)
   - [IntelliJ IDEA Setup](IntelliJ-IDEA-Setup)
 - **Mixins**
+- **Cosmic Reach**
+- **Project Zomboid**
