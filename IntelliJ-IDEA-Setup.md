@@ -37,5 +37,5 @@ you’ll also need a small workaround because the plugin doesn’t yet support t
 <img width="609" height="460" alt="Restart IDE prompt" src="https://github.com/user-attachments/assets/4fd2d0f3-4c2a-468c-b5d0-06913b2b2fda" />
 
 
-## Workaround for Minecraft Development plugin on java 23
+## Workaround for Minecraft Development plugin on java 23+
 Todo: if you need this just join the discord and we will help you 
